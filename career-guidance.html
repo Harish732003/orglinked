@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Guidance - TechVentures</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles-pages.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+  <!-- Header Navigation -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">TV</div>
+        <span>TechVentures</span>
+      </a>
+      
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="jobs.html" class="nav-link">Jobs</a>
+        <a href="career.html" class="nav-link">Career</a>
+        <a href="upload-resume.html" class="nav-link">Upload Resume</a>
+        <a href="career-guidance.html" class="nav-link active">Career Guidance</a>
+      </nav>
+      
+      <a href="contact.html" class="btn btn-primary header-cta">CONTACT US</a>
+      
+      <button class="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    
+    <div class="mobile-nav-overlay">
+      <nav class="mobile-nav-links">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="about.html" class="mobile-nav-link">About Us</a>
+        <a href="services.html" class="mobile-nav-link">Services</a>
+        <a href="jobs.html" class="mobile-nav-link">Jobs</a>
+        <a href="career.html" class="mobile-nav-link">Career</a>
+        <a href="upload-resume.html" class="mobile-nav-link">Upload Resume</a>
+        <a href="career-guidance.html" class="mobile-nav-link active">Career Guidance</a>
+        <a href="contact.html" class="mobile-nav-link">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Guidance Hero -->
+  <section class="guidance-hero">
+    <div class="container">
+      <h1 class="section-title fade-in-slide" style="text-align: center;">Career Guidance Hub</h1>
+      <p class="section-subtitle fade-in-slide" style="margin: 0 auto 40px;">Expert advice, industry insights, and resources to accelerate your engineering career</p>
+      
+      <!-- Tag Filters -->
+      <div class="guidance-filters fade-in-slide">
+        <button class="tag-filter active">All Topics</button>
+        <button class="tag-filter">Resume Tips</button>
+        <button class="tag-filter">Interview Prep</button>
+        <button class="tag-filter">Industry Trends</button>
+        <button class="tag-filter">Skill Development</button>
+        <button class="tag-filter">Salary Guide</button>
+        <button class="tag-filter">Career Switching</button>
+      </div>
+      
+      <!-- Blog Carousel -->
+      <div class="carousel-container fade-in-slide">
+        <div class="carousel-track">
+          <article class="blog-card">
+            <div class="blog-card-image">📝</div>
+            <div class="blog-card-content">
+              <span class="blog-card-category">Resume Tips</span>
+              <h3 class="blog-card-title">Crafting the Perfect VLSI Engineer Resume</h3>
+              <p class="blog-card-excerpt">Highlight your technical skills, projects, and achievements that matter to semiconductor recruiters.</p>
+              <div class="blog-card-meta">
+                <span>📅 Dec 18, 2024</span>
+                <span>⏱️ 8 min read</span>
+              </div>
+            </div>
+          </article>
+          
+          <article class="blog-card">
+            <div class="blog-card-image">🎤</div>
+            <div class="blog-card-content">
+              <span class="blog-card-category">Interview Prep</span>
+              <h3 class="blog-card-title">Top 50 Aerospace Engineering Interview Questions</h3>
+              <p class="blog-card-excerpt">Prepare for technical interviews with these commonly asked questions in the aerospace sector.</p>
+              <div class="blog-card-meta">
+                <span>📅 Dec 12, 2024</span>
+                <span>⏱️ 12 min read</span>
+              </div>
+            </div>
+          </article>
+          
+          <article class="blog-card">
+            <div class="blog-card-image">📈</div>
+            <div class="blog-card-content">
+              <span class="blog-card-category">Industry Trends</span>
+              <h3 class="blog-card-title">2025 Salary Trends in Semiconductor Industry</h3>
+              <p class="blog-card-excerpt">Comprehensive analysis of compensation packages across experience levels and specializations.</p>
+              <div class="blog-card-meta">
+                <span>📅 Dec 8, 2024</span>
+                <span>⏱️ 10 min read</span>
+              </div>
+            </div>
+          </article>
+          
+          <article class="blog-card">
+            <div class="blog-card-image">🔧</div>
+            <div class="blog-card-content">
+              <span class="blog-card-category">Skill Development</span>
+              <h3 class="blog-card-title">Essential Tools Every Civil Engineer Should Master</h3>
+              <p class="blog-card-excerpt">From AutoCAD to Revit, learn the software skills that will boost your infrastructure career.</p>
+              <div class="blog-card-meta">
+                <span>📅 Dec 3, 2024</span>
+                <span>⏱️ 7 min read</span>
+              </div>
+            </div>
+          </article>
+          
+          <article class="blog-card">
+            <div class="blog-card-image">🔄</div>
+            <div class="blog-card-content">
+              <span class="blog-card-category">Career Switching</span>
+              <h3 class="blog-card-title">Transitioning from Software to Embedded Systems</h3>
+              <p class="blog-card-excerpt">A step-by-step guide for developers looking to move into hardware-adjacent roles.</p>
+              <div class="blog-card-meta">
+                <span>📅 Nov 28, 2024</span>
+                <span>⏱️ 9 min read</span>
+              </div>
+            </div>
+          </article>
+        </div>
+        
+        <div class="carousel-nav">
+          <button class="carousel-btn prev">←</button>
+          <button class="carousel-btn next">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Additional Resources Section -->
+  <section class="section-padding" style="background: var(--bg-alt);">
+    <div class="container">
+      <h2 class="section-title fade-in-slide" style="text-align: center; margin-bottom: 60px;">Additional Resources</h2>
+      
+      <div class="why-us-grid">
+        <div class="why-us-card fade-in-slide">
+          <div class="why-us-icon">📚</div>
+          <h3>Technical Guides</h3>
+          <p>In-depth tutorials and reference materials for various engineering disciplines.</p>
+          <a href="#" class="bento-link" style="margin-top: 16px;">Browse Guides →</a>
+        </div>
+        
+        <div class="why-us-card fade-in-slide">
+          <div class="why-us-icon">🎥</div>
+          <h3>Webinar Library</h3>
+          <p>Recorded sessions from industry experts on career development and technical topics.</p>
+          <a href="#" class="bento-link" style="margin-top: 16px;">Watch Now →</a>
+        </div>
+        
+        <div class="why-us-card fade-in-slide">
+          <div class="why-us-icon">👥</div>
+          <h3>Mentorship Program</h3>
+          <p>Connect with experienced professionals who can guide your career journey.</p>
+          <a href="#" class="bento-link" style="margin-top: 16px;">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <video class="footer-video-bg" autoplay muted loop playsinline>
+      <source src="https://assets.mixkit.co/videos/preview/mixkit-abstract-technology-network-lines-background-27544-large.mp4" type="video/mp4">
+    </video>
+    
+    <div class="container footer-content">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">TV</div>
+            <span style="color: white;">TechVentures</span>
+          </a>
+          <p>Connecting exceptional engineering talent with industry-leading companies. Your partner in technical excellence.</p>
+          <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+        </div>
+        
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <nav class="footer-links">
+            <a href="about.html" class="footer-link">About Us</a>
+            <a href="services.html" class="footer-link">Services</a>
+            <a href="jobs.html" class="footer-link">Job Openings</a>
+            <a href="career.html" class="footer-link">Careers</a>
+            <a href="contact.html" class="footer-link">Contact</a>
+          </nav>
+        </div>
+        
+        <div>
+          <h4 class="footer-heading">Resources</h4>
+          <nav class="footer-links">
+            <a href="career-guidance.html" class="footer-link">Career Guidance</a>
+            <a href="upload-resume.html" class="footer-link">Upload Resume</a>
+            <a href="#" class="footer-link">Blog</a>
+            <a href="#" class="footer-link">Case Studies</a>
+          </nav>
+        </div>
+        
+        <div>
+          <h4 class="footer-heading">Contact Us</h4>
+          <div class="footer-contact-item">
+            <div class="footer-contact-icon">📍</div>
+            <div class="footer-contact-text">
+              123 Tech Park, Innovation Street<br>
+              Bangalore, KA 560001<br>
+              India
+            </div>
+          </div>
+          <div class="footer-contact-item">
+            <div class="footer-contact-icon">📧</div>
+            <div class="footer-contact-text">hello@techventures.com</div>
+          </div>
+          <div class="footer-contact-item">
+            <div class="footer-contact-icon">📞</div>
+            <div class="footer-contact-text">+91 80 1234 5678</div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p class="footer-copyright">© 2024 TechVentures. All rights reserved.</p>
+        <nav class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="transitions.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
