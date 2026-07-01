@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jobs - TechVentures</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles-pages.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+  <!-- Header Navigation -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">TV</div>
+        <span>TechVentures</span>
+      </a>
+      
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="jobs.html" class="nav-link active">Jobs</a>
+        <a href="career.html" class="nav-link">Career</a>
+        <a href="upload-resume.html" class="nav-link">Upload Resume</a>
+        <a href="career-guidance.html" class="nav-link">Career Guidance</a>
+      </nav>
+      
+      <a href="contact.html" class="btn btn-primary header-cta">CONTACT US</a>
+      
+      <button class="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    
+    <div class="mobile-nav-overlay">
+      <nav class="mobile-nav-links">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="about.html" class="mobile-nav-link">About Us</a>
+        <a href="services.html" class="mobile-nav-link">Services</a>
+        <a href="jobs.html" class="mobile-nav-link active">Jobs</a>
+        <a href="career.html" class="mobile-nav-link">Career</a>
+        <a href="upload-resume.html" class="mobile-nav-link">Upload Resume</a>
+        <a href="career-guidance.html" class="mobile-nav-link">Career Guidance</a>
+        <a href="contact.html" class="mobile-nav-link">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Jobs Hero -->
+  <section class="jobs-hero">
+    <div class="container">
+      <h1 class="section-title fade-in-slide" style="text-align: center;">Featured Openings</h1>
+      <p class="section-subtitle fade-in-slide" style="margin: 0 auto 40px;">Discover exciting opportunities across semiconductor, aerospace, civil infrastructure, and more</p>
+      
+      <!-- Filters -->
+      <div class="jobs-filters fade-in-slide">
+        <div class="filters-row">
+          <input type="text" id="job-search" class="search-input" placeholder="Search jobs by title or keyword...">
+          
+          <select id="sector-filter" class="filter-select">
+            <option value="">All Sectors</option>
+            <option value="semiconductor">Semiconductor</option>
+            <option value="aerospace">Aerospace</option>
+            <option value="civil">Civil Infrastructure</option>
+            <option value="engineering">Mechanical Engineering</option>
+            <option value="electronics">Electronics</option>
+          </select>
+          
+          <select id="location-filter" class="filter-select">
+            <option value="">All Locations</option>
+            <option value="Bangalore">Bangalore</option>
+            <option value="Chennai">Chennai</option>
+            <option value="Hyderabad">Hyderabad</option>
+            <option value="Pune">Pune</option>
+            <option value="Mumbai">Mumbai</option>
+          </select>
+          
+          <select id="experience-filter" class="filter-select">
+            <option value="">All Experience</option>
+            <option value="Mid">Mid Level</option>
+            <option value="Senior">Senior</option>
+            <option value="Lead">Lead/Principal</option>
+          </select>
+        </div>
+      </div>
+      
+      <!-- Jobs Grid -->
+      <div id="jobs-list-container" class="jobs-grid">
+        <!-- Jobs will be rendered here by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Job Modal -->
+  <div id="modal-overlay" class="modal-overlay">
+    <div id="job-modal" class="modal-content">
+      <!-- Modal content will be populated by JavaScript -->
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <video class="footer-video-bg" autoplay muted loop playsinline>
+      <source src="https://assets.mixkit.co/videos/preview/mixkit-abstract-technology-network-lines-background-27544-large.mp4" type="video/mp4">
+    </video>
+    
+    <div class="container footer-content">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">TV</div>
+            <span style="color: white;">TechVentures</span>
+          </a>
+          <p>Connecting exceptional engineering talent with industry-leading companies. Your partner in technical excellence.</p>
+          <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+        </div>
+        
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <nav class="footer-links">
+            <a href="about.html" class="footer-link">About Us</a>
+            <a href="services.html" class="footer-link">Services</a>
+            <a href="jobs.html" class="footer-link">Job Openings</a>
+            <a href="career.html" class="footer-link">Careers</a>
+            <a href="contact.html" class="footer-link">Contact</a>
+          </nav>
+        </div>
+        
+        <div>
+          <h4 class="footer-heading">Resources</h4>
+          <nav class="footer-links">
+            <a href="career-guidance.html" class="footer-link">Career Guidance</a>
+            <a href="upload-resume.html" class="footer-link">Upload Resume</a>
+            <a href="#" class="footer-link">Blog</a>
+            <a href="#" class="footer-link">Case Studies</a>
+          </nav>
+        </div>
+        
+        <div>
+          <h4 class="footer-heading">Contact Us</h4>
+          <div class="footer-contact-item">
+            <div class="footer-contact-icon">📍</div>
+            <div class="footer-contact-text">
+              123 Tech Park, Innovation Street<br>
+              Bangalore, KA 560001<br>
+              India
+            </div>
+          </div>
+          <div class="footer-contact-item">
+            <div class="footer-contact-icon">📧</div>
+            <div class="footer-contact-text">hello@techventures.com</div>
+          </div>
+          <div class="footer-contact-item">
+            <div class="footer-contact-icon">📞</div>
+            <div class="footer-contact-text">+91 80 1234 5678</div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p class="footer-copyright">© 2024 TechVentures. All rights reserved.</p>
+        <nav class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="transitions.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

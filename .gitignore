@@ -1,0 +1,3 @@
+Nothing should be ignored in this case, as the added files are all source code and HTML/CSS/JS files without any build artifacts, dependencies, or temporary files.
+
+Output: (empty)
